@@ -1,0 +1,461 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\models\\companydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\companydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\finance\\views\\finances\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\finance\\views\\finances\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\finance\\views\\finances\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\finance\\views\\finances\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\finance\\views\\finances\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\finance\\views\\finances\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\finance\\controllers\\financescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\finance\\controllers\\financescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\admin\\views\\admins\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\admin\\views\\admins\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\admin\\views\\admins\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\admin\\views\\admins\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\admin\\views\\admins\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\admin\\views\\admins\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\admin\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\admin\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication1\\Areas\\HR\\Views\\Employee\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication1\\Areas\\HR\\Views\\Employee\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication1\\Areas\\HR\\Views\\Employee\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|d:\\faculty\\iti\\mvc\\assignments\\assignment5\\day_05\\webapplication1\\areas\\hr\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48D19E96-03DC-4E96-937C-20D8A1745DEC}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\areas\\hr\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:34:39.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:34:35.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Employee.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\Employee.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:34:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Department.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\Department.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:34:31.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompanyDbContext.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\CompanyDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\CompanyDbContext.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Models\\CompanyDbContext.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\CompanyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:34:29.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:34:14.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAIwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T15:10:32.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Department\\Delete.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T16:57:05.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Department\\Details.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Details.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Department\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T16:39:55.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T16:53:07.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Department\\Index.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T16:39:18.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwEkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T16:39:11.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Views\\Finances\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Finance\\Views\\Finances\\Index.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Views\\Finances\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\Finance\\Views\\Finances\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:33:44.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:33:44.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\Finance\\Views\\Finances\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:33:43.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FinancesController.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Controllers\\FinancesController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Finance\\Controllers\\FinancesController.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Finance\\Controllers\\FinancesController.cs",
+              "RelativeToolTip": "WebApplication1\\Areas\\Finance\\Controllers\\FinancesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:33:39.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Views\\Admins\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Admin\\Views\\Admins\\Index.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Views\\Admins\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\Admin\\Views\\Admins\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:33:32.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:33:32.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\Admin\\Views\\Admins\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:33:30.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminsController.cs",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Controllers\\AdminsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\Admin\\Controllers\\AdminsController.cs",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\Admin\\Controllers\\AdminsController.cs",
+              "RelativeToolTip": "WebApplication1\\Areas\\Admin\\Controllers\\AdminsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:33:27.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T18:01:38.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T17:50:29.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T17:27:15.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T17:13:13.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Areas\\HR\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "D:\\Faculty\\ITI\\MVC\\Assignments\\Assignment5\\Day_05\\WebApplication1\\Areas\\HR\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "WebApplication1\\Areas\\HR\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T17:17:13.985Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
